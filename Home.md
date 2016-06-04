@@ -9,6 +9,3 @@
 3. [常见问题](https://github.com/yscoder/hexo-theme-indigo/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 
-如果您有好的建议或使用中发现问题，可给我发 Issues 或 Pull requests。
-
-
